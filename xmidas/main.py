@@ -361,7 +361,7 @@ class midasWindow(QtWidgets.QMainWindow):
             if self.file_name.endswith(".h5"):
                 self.im_stack, mono_e, bl_name, self.avgIo = get_xrf_data(self.file_name)
                 self.statusbar_main.showMessage(f"Data from {bl_name}")
-                self.sb_zrange2.setValue(mono_e / 10)
+                self.sb_zrange2.setValue(round(mono_e / 10))
                 self.energy = []
 
             elif self.file_name.endswith(".tiff") or self.file_name.endswith(".tif"):
